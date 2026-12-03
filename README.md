@@ -7,7 +7,7 @@
 I build practical software that turns complex workflows and scattered data into clear, dependable tools.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kimkoins.me-111827?style=flat-square&logo=vercel&logoColor=white)](https://kimkoins.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kim_Koinz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/koinz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Papius_K._Koinange-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/koinz)
 [![Email](https://img.shields.io/badge/Email-pap.koin%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pap.koin@gmail.com)
 
 </div>
@@ -18,18 +18,23 @@ I build practical software that turns complex workflows and scattered data into 
 
 I'm a full-stack engineer with a background in security operations and a focus on Python applications, data pipelines, workflow automation, and modern web development. I enjoy taking ambiguous, real-world problems and shaping them into systems that are easier to understand, operate, and extend.
 
-My recent work includes business-intelligence collection pipelines, financial-data processing, CRM workflow tooling, document retrieval, and full-stack applications built with Python and Next.js.
+My recent work includes business-intelligence collection pipelines, financial-data processing, a client and invoicing tracker, and a full-stack bookings, courses, and payments platform with an AI assistant grounded in the company's own content, built with Python and Next.js.
 
 ## Featured work
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/pkoin09/biz_Intel">Biz Intel</a></h3>
       <p>A configurable business-intelligence pipeline for collecting, normalizing, deduplicating, and enriching business data from multiple sources.</p>
       <p><strong>Python · Scrapy · Playwright · DuckDB · YAML</strong></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/pkoin09/crm-pipeline-tracker">CRM Pipeline Tracker</a></h3>
+      <p>A local-first tracker for clients, proposals, contracts, invoices, and payments, with generated PDFs and an event timeline for every job.</p>
+      <p><strong>FastAPI · Next.js · DuckDB · Typer</strong></p>
+    </td>
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/pkoin09/Digitz">Digitz</a></h3>
       <p>A financial-data workflow for ingesting and classifying transactions, neutralizing transfers, and producing analytics and tax-oriented exports.</p>
       <p><strong>Python · DuckDB · Pandas · Gemini</strong></p>
@@ -37,7 +42,7 @@ My recent work includes business-intelligence collection pipelines, financial-da
   </tr>
 </table>
 
-> More work—including CRM automation, document retrieval, and full-stack product development—is documented on my [portfolio](https://kimkoins.me).
+> More work, including a bookings, courses, and payments platform built for a services startup (client confidential), is on my [portfolio](https://kimkoins.me).
 
 ## Tools I work with
 
